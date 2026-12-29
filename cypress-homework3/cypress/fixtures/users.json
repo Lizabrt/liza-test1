@@ -1,0 +1,25 @@
+{
+  "validUser": {
+    "title": "Mrs",
+    "name": "Liza QA",
+    "email": "liza.brt.homework3@test.com",
+    "password": "Test@12345",
+    "birthDay": "15",
+    "birthMonth": "May",
+    "birthYear": "1992",
+    "firstName": "Liza",
+    "lastName": "Tester",
+    "company": "QA Company",
+    "address": "12 Rustaveli Ave",
+    "address2": "Apartment 5",
+    "country": "Canada",
+    "state": "Ontario",
+    "city": "Toronto",
+    "zipcode": "M5H 2N2",
+    "mobileNumber": "+15551234567"
+  },
+  "invalidUser": {
+    "email": "liza.brt.wrong.user@test.com",
+    "password": "WrongPass123"
+  }
+}
